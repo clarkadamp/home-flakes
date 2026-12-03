@@ -8,6 +8,8 @@
         "bluesnooze"
         "clocker"
         "openmtp"
+        # set default apps
+        "swiftdefaultappsprefpane"
       ];
     };
   };

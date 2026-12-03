@@ -7,6 +7,7 @@ let
         "nix-command"
         "pipe-operators"
       ];
+      accept-flake-config = true;
     };
   };
 in
