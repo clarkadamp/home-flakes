@@ -26,8 +26,9 @@
       imports = [
         self.inputs.noctalia.homeModules.default
       ];
-      home.packages = [
+      home.packages = with pkgs; [
         noctalia
+        qrencode
       ];
       programs.noctalia =
         let

@@ -8,7 +8,17 @@ in
         networking
       ];
     };
-    networking.networkmanager.enable = true;
+    networking.networkmanager = {
+      enable = true;
+      settings = {
+        connectivity = {
+          enabled = false;
+          uri = "http://network-test.debian.org/nm";
+          response = "NetworkManager is online";
+          interval = 300;
+        };
+      };
+    };
     users.users.cladam = {
       extraGroups = [
         "networkmanager"

@@ -67,6 +67,9 @@
         configType = "lua";
         portalPackage = null;
         xwayland.enable = true; # Xwayland can be disabled.
+        plugins = with pkgs.hyprlandPlugins; [
+          # hyprgrass
+        ];
       };
       xdg.configFile =
         (self.factory.symlinkDotfiles {
