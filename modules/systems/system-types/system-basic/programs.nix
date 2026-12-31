@@ -9,6 +9,15 @@
           name = "nx-switch";
           text = ''nixos-rebuild switch --sudo --flake ~/system-flakes "''${@}"'';
         })
+        (writeShellApplication {
+          name = "update-flake";
+          text = builtins.readFile ../../../nix/update-flake.sh;
+          runtimeInputs = with pkgs; [
+            curl
+            gnused
+            jq
+          ];
+        })
         parted
         pciutils
         systemctl-tui
